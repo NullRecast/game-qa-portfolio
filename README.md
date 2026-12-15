@@ -29,3 +29,74 @@ I test PC games on a low-spec laptop with integrated graphics. I investigate lau
 | GPU | Intel UHD Graphics (integrated) |
 | RAM | 8 GB DDR4 (3200 MT/s) |
 | Storage | 512 GB NVMe SSD |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Support Ticket History
+
+### Attempt #1
+
+**Tester:** The matchmaking system is broken.
+
+**Developer:** Working as intended.
+
+**Status:** Closed.
+
+---
+
+### Attempt #2
+
+**Tester:** I would actually like to meet her.
+
+**Developer:** According to your previous statements,
+you prefer being alone.
+
+**Tester:** THAT DOESN'T FUCKING MEAN—
+
+**Status:** Closed.
+
+---
+
+### Attempt #3
+
+**Developer:** This issue has already been reported
+by another user.
+
+**Tester:** Wait. By whom?
+
+**Developer:** A female user with identical requirements,
+personality traits and compatibility preferences.
+
+**Tester:** CAN YOU INTRODUCE US?!
+
+**Developer:** Unfortunately, both users have disabled
+friend requests from strangers.
+
+**Status:** Closed — Duplicate.
+
+---
+
+## Customer Satisfaction Survey
+
+**How would you rate our technical support?**
+
+100/10
+
+**Would you recommend this universe to other users?**
+
+No.
