@@ -47,6 +47,168 @@ I test PC games on a low-spec laptop with integrated graphics. I investigate lau
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Support Ticket History
 
 ### Attempt #1
@@ -61,7 +223,8 @@ I test PC games on a low-spec laptop with integrated graphics. I investigate lau
 
 ### Attempt #2
 
-**Tester:** I would actually like to meet her.
+**Tester:** How am I supposed to meet someone compatible
+if neither of us enjoys meeting new people?
 
 **Developer:** According to your previous statements,
 you prefer being alone.
@@ -73,6 +236,8 @@ you prefer being alone.
 ---
 
 ### Attempt #3
+
+**Tester:** I'd like to reopen my previous ticket.
 
 **Developer:** This issue has already been reported
 by another user.
